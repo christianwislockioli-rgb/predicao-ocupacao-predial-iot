@@ -6,7 +6,7 @@ Pipeline de Ciência de Dados desenvolvido em Python para prever a ocupação de
 
 ## Apresentação do Projeto
 
-* **Vídeo :** [Assistir ao Vídeo]()
+* **Vídeo :** [Assistir ao Vídeo](https://drive.google.com/file/d/1-r7TxJtRD_CJDxoIfbjMZroItv4b-4mj/view?usp=sharing)
 * **Autor:** Christian Lorenzo Oliveira Wislocki
 
 ---
